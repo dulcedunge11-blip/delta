@@ -5,7 +5,8 @@ import { createIcons, Menu, X, ChevronDown, ChevronRight, Code2, Building2, Clou
 const icons = {Menu, X, ChevronDown, ChevronRight, Code2, Building2, CloudUpload, GraduationCap, Headset, Handshake, Sigma, BrainCircuit, Landmark, Info, ArrowRight, Phone, Mail, MapPin, Facebook, Instagram, Linkedin, Youtube, Send, Globe2, ShieldCheck, BriefcaseBusiness, Sparkles, CheckCircle2, ExternalLink, UserRound, FileText, MessageCircle, Users};
 let cfg = {
   legalName: 'NEXO DELTA TECH — TECNOLOGIA E SERVISOS, LDA', nif: '5003617530',
-   email: 'info@nexodeltatech.com', 
+ phones: ['+244 940 982 108' , '+244 952 103 491'], email: 'info@nexodeltatech.com', location: 'Luanda, Angola'
+  socials:  { facebook: '', instagram: '', linkedin: '', tiktok: '', youtube: ''  }
 };
 const products = [
   {name:'SIGMA', subtitle:'Plataforma Integrada', icon:'sigma', desc:'Um ecossistema digital para aproximar pessoas, organizações e oportunidades.'},
